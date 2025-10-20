@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTMHRQ - Big Data & AI Innovator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #f1f5f9;
+    }
+    .section-title {
+      @apply text-3xl md:text-4xl font-bold text-white mb-8;
+    }
+    .card {
+      @apply bg-gray-800 bg-opacity-80 backdrop-blur-md shadow-2xl rounded-xl p-6 transform transition duration-500 hover:scale-105 hover:shadow-blue-500/50;
+    }
+    .hero-particles {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+    .tech-icon {
+      @apply w-12 h-12 mx-2 opacity-80 hover:opacity-100 transition transform hover:scale-110;
+    }
+    .project-img {
+      @apply w-full h-48 object-cover rounded-lg mb-4;
+    }
+    .list-item {
+      @apply flex items-start mb-4;
+    }
+    .list-icon {
+      @apply text-blue-400 mr-3 text-xl;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="bg-gray-900 bg-opacity-90 shadow-lg fixed w-full z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16">
+        <div class="flex items-center">
+          <h1 class="text-3xl font-bold text-blue-400 font-['Roboto Mono']">HTMHRQ</h1>
+        </div>
+        <div class="flex items-center space-x-6">
+          <a href="#about" class="text-gray-300 hover:text-blue-400 transition">About</a>
+          <a href="#standout" class="text-gray-300 hover:text-blue-400 transition">Stand Out</a>
+          <a href="#services" class="text-gray-300 hover:text-blue-400 transition">Services</a>
+          <a href="#projects" class="text-gray-300 hover:text-blue-400 transition">Projects</a>
+          <a href="#education" class="text-gray-300 hover:text-blue-400 transition">Education</a>
+          <a href="#contact" class="text-gray-300 hover:text-blue-400 transition">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section with Particles.js -->
+  <section class="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-900 to-indigo-900 relative overflow-hidden">
+    <div id="particles-js" class="hero-particles"></div>
+    <div class="hero-content text-center max-w-4xl mx-auto px-4" data-aos="zoom-in" data-aos-duration="1200">
+      <h1 class="text-5xl md:text-7xl font-bold mb-4 font-['Roboto Mono'] text-blue-300">HTMHRQ</h1>
+      <p class="text-xl md:text-2xl mb-6 text-gray-200">Big Data & AI Innovator | Turning Data into Actionable Insights</p>
+      <a href="#about" class="inline-block bg-blue-500 text-white font-semibold py-3 px-8 rounded-lg hover:bg-blue-600 transition transform hover:scale-105">Explore My Profile</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title text-center" data-aos="fade-up">About HTMHRQ</h2>
+      <div class="card" data-aos="fade-up" data-aos-delay="100">
+        <p class="text-gray-300 leading-relaxed">
+          I’m Haytam (HTMHRQ), a driven Big Data & AI specialist with a strong foundation in mathematics, programming, and problem-solving. I’m currently pursuing a degree in Big Data & Artificial Intelligence at ENSA Tetouan, where I focus on building intelligent, data-driven solutions that help businesses automate tasks, extract insights, and make smarter decisions.
+        </p>
+        <p class="text-gray-300 leading-relaxed mt-4">
+          I combine technical excellence, analytical thinking, creativity, and professionalism to deliver high-impact solutions. Whether it’s automation, AI modeling, or data insights, I help businesses and individuals save time, optimize decisions, and unlock the full potential of their data. I’m ready to take on projects of any scale, starting with a test task to show results quickly.
+        </p>
+        <p class="text-gray-300 leading-relaxed mt-4">
+          As a multilingual professional (Arabic, French, English, Spanish), I’m equipped to work with international clients. My blend of academic rigor and practical skills, along with soft skills like communication, reliability, patience, and explaining complex concepts simply, makes me a versatile collaborator.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- What Makes Me Stand Out Section -->
+  <section id="standout" class="py-20 bg-gray-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title text-center" data-aos="fade-up">What Makes Me Stand Out</h2>
+      <div class="card" data-aos="fade-up" data-aos-delay="100">
+        <ul>
+          <li class="list-item"><span class="list-icon">⚙️</span><span class="font-semibold text-blue-300">Technical Expertise:</span> Python, C++, data analysis, machine learning, data visualization, and automation. I’m comfortable with large datasets, predictive modeling, and building practical AI solutions.</li>
+          <li class="list-item"><span class="list-icon">🧠</span><span class="font-semibold text-blue-300">Analytical Mindset:</span> My background in mathematics and preparatory classes gives me the ability to break down complex problems, identify patterns, and develop efficient solutions.</li>
+          <li class="list-item"><span class="list-icon">🔍</span><span class="font-semibold text-blue-300">Attention to Detail:</span> I ensure all code, scripts, and analyses are clean, accurate, and optimized.</li>
+          <li class="list-item"><span class="list-icon">🔄</span><span class="font-semibold text-blue-300">Adaptability:</span> I quickly learn new tools, frameworks, or programming languages as projects demand.</li>
+          <li class="list-item"><span class="list-icon">✅</span><span class="font-semibold text-blue-300">Reliability & Professionalism:</span> I meet deadlines, communicate clearly, and maintain a client-first mindset.</li>
+          <li class="list-item"><span class="list-icon">💡</span><span class="font-semibold text-blue-300">Creative Problem-Solving:</span> Beyond code, I explore innovative approaches to automate processes and solve real-world business challenges.</li>
+          <li class="list-item"><span class="list-icon">📈</span><span class="font-semibold text-blue-300">Passion for Growth:</span> I constantly update my knowledge with courses, projects, and practical experiments in AI, data science, and big data.</li>
+          <li class="list-item"><span class="list-icon">🚀</span><span class="font-semibold text-blue-300">Self-Motivated & Proactive:</span> I propose solutions, not just follow instructions.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title text-center" data-aos="fade-up">What I Can Do for You</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="text-xl font-semibold text-blue-300 mb-2">Python Programming & Automation</h3>
+          <p class="text-gray-300">Automate repetitive business tasks with Python scripts to save time and reduce errors using tools like Jupyter Notebook and PyCharm.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="text-xl font-semibold text-blue-300 mb-2">Data Analysis & Visualization</h3>
+          <p class="text-gray-300">Analyze, clean, and visualize your data with Pandas, NumPy, Matplotlib, Seaborn, and Tableau to make it actionable and understandable.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="300">
+          <h3 class="text-xl font-semibold text-blue-300 mb-2">Machine Learning & AI Models</h3>
+          <p class="text-gray-300">Build predictive models (regression, classification, decision trees) to forecast trends, classify data, or optimize operations using TensorFlow and PyTorch.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="400">
+          <h3 class="text-xl font-semibold text-blue-300 mb-2">Big Data Foundations</h3>
+          <p class="text-gray-300">Design and manage data pipelines and workflows to process large datasets efficiently, leveraging tools like Apache Airflow.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="500">
+          <h3 class="text-xl font-semibold text-blue-300 mb-2">Dashboards & Reports</h3>
+          <p class="text-gray-300">Design dashboards and reports to monitor key metrics in real-time, supporting small businesses, startups, or individuals with data-driven solutions.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="600">
+          <h3 class="text-xl font-semibold text-blue-300 mb-2">Software & Tools</h3>
+          <p class="text-gray-300">Proficient in C++, Jupyter Notebook, PyCharm, Git/GitHub, Excel automation, and CSV handling for seamless project delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 bg-gray-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title text-center" data-aos="fade-up">Projects</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://www.predictiveanalyticstoday.com/wp-content/uploads/2016/05/Predictive-Analytics-Visualizations-for-Actionable-Insight-into-Lead-Generation-Programs-1000x578.png" alt="Predictive Analytics" class="project-img">
+          <h3 class="text-xl font-semibold text-blue-300 mb-2">Predictive Sales Analytics</h3>
+          <p class="text-gray-300">Developed a machine learning model using Python and scikit-learn to predict sales trends, achieving 85% accuracy.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+          <img src="https://estuary.dev/static/5b09985de4b79b84bf1a23d8cf2e0c85/ca677/03_Data_Pipeline_Automation_ETL_ELT_Pipelines_04270ee8d8.png" alt="Data Pipeline" class="project-img">
+          <h3 class="text-xl font-semibold text-blue-300 mb-2">Automated Data Pipeline</h3>
+          <p class="text-gray-300">Built an automated ETL pipeline with Python and Apache Airflow, reducing data processing time by 40%.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="300">
+          <img src="https://i0.wp.com/www.phdata.io/wp-content/uploads/2024/02/dashboard-preview.png" alt="Data Dashboard" class="project-img">
+          <h3 class="text-xl font-semibold text-blue-300 mb-2">Interactive Data Dashboard</h3>
+          <p class="text-gray-300">Created a Tableau dashboard for real-time business insights, integrating multiple data sources.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title text-center" data-aos="fade-up">Education</h2>
+      <div class="card" data-aos="fade-up" data-aos-delay="100">
+        <h3 class="text-xl font-semibold text-blue-300">ENSA Tetouan</h3>
+        <p class="text-gray-300">Degree in Big Data & Artificial Intelligence</p>
+        <p class="text-gray-400 text-sm">Current</p>
+      </div>
+      <div class="card mt-4" data-aos="fade-up" data-aos-delay="200">
+        <h3 class="text-xl font-semibold text-blue-300">Preparatory Classes (MP Track)</h3>
+        <p class="text-gray-300">Strong foundation in mathematics and programming</p>
+      </div>
+      <div class="card mt-4" data-aos="fade-up" data-aos-delay="300">
+        <h3 class="text-xl font-semibold text-blue-300">Baccalaureate in Mathematical Sciences</h3>
+        <p class="text-gray-300">Solid grounding in mathematical principles</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-gray-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title text-center" data-aos="fade-up">Get in Touch</h2>
+      <div class="card" data-aos="fade-up" data-aos-delay="100">
+        <p class="text-gray-300 mb-4">Ready to turn your data into insights or automate your workflows? Let’s collaborate on your next Big Data or AI project!</p>
+        <p class="text-gray-300 mb-4">
+          <span class="font-semibold text-blue-300">Email:</span> <a href="mailto:elharraqhaytham@gmail.com" class="text-blue-400 hover:underline">elharraqhaytham@gmail.com</a>
+        </p>
+        <p class="text-gray-300 mb-4">
+          <span class="font-semibold text-blue-300">Social:</span> <a href="https://x.com/haythamelharraq" class="text-blue-400 hover:underline">@haythamelharraq</a>
+        </p>
+        <a href="mailto:elharraqhaytham@gmail.com" class="inline-block bg-blue-500 text-white font-semibold py-3 px-8 rounded-lg hover:bg-blue-600 transition transform hover:scale-105">Contact HTMHRQ</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p>&copy; 2025 HTMHRQ. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Initialize Particles.js, AOS, and GSAP -->
+  <script>
+    particlesJS('particles-js', {
+      particles: {
+        number: { value: 100, density: { enable: true, value_area: 800 } },
+        color: { value: '#60a5fa' },
+        shape: { type: 'polygon', polygon: { nb_sides: 6 } },
+        opacity: { value: 0.3, random: true },
+        size: { value: 4, random: true },
+        line_linked: { enable: true, distance: 120, color: '#93c5fd', opacity: 0.4, width: 1 },
+        move: { enable: true, speed: 3, direction: 'none', random: false, straight: false, out_mode: 'out', bounce: false }
+      },
+      interactivity: {
+        detect_on: 'canvas',
+        events: { onhover: { enable: true, mode: 'grab' }, onclick: { enable: true, mode: 'push' }, resize: true },
+        modes: { grab: { distance: 140, line_linked: { opacity: 0.7 } }, push: { particles_nb: 4 } }
+      },
+      retina_detect: true
+    });
+
+    AOS.init();
+
+    // GSAP animation for hero section
+    gsap.from(".hero-content h1", { duration: 1.5, y: 50, opacity: 0, ease: "power3.out" });
+    gsap.from(".hero-content p", { duration: 1.5, y: 50, opacity: 0, delay: 0.3, ease: "power3.out" });
+    gsap.from(".hero-content a", { duration: 1.5, y: 50, opacity: 0, delay: 0.6, ease: "power3.out" });
+  </script>
+</body>
+</html>
